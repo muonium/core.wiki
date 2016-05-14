@@ -40,7 +40,7 @@ Rules :
 
 ### Member's privacy
 
-- The private informations of members must be encrypted with the Paul Feuvraux's and Romain Claveau 's private key and stocked on the group server
+- The private informations of members must be encrypted with the Paul Feuvraux's and Romain Claveau 's private key (RSA - 4096) and stocked on the group server
 
 # Governance
 
