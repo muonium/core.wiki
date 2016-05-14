@@ -18,7 +18,19 @@ Rules :
 - All projects must be published in Gnu GPL version 3 or Apache License version 2.0
 - Libraries must be published in Apache License version 2.0
 
-# Governance 
+## Privacy
+
+### User's privacy
+
+- No advertisement authorized
+- Datum must be encrypted at the client side
+
+### Government
+
+- We are not allowed to give datum to any government
+- If we must do it, we have to contact the user(s) concerned before
+
+# Governance
 
 - Only Paul Feuvraux and Romain Claveau have the lead for economic desicions
 - Only Paul Feuvraux and Roman Claveau have the lead for internal social problems
@@ -30,3 +42,4 @@ Rules :
 - All decisions must be approved by vote
 - All members must vote
 - For doubt decisions, we can propose referendum to have the opinion of the users
+- Any member can propose a referendum at any moment
