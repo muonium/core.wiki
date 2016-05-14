@@ -48,7 +48,7 @@ Rules :
 # Recruitment
 
 - Only Paul Feuvraux and Romain Claveau can recruit
-- Only
+- You must smiling while you work, because we don't work with sad persons
 
 # Because it's cool
 
