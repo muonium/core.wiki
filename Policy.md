@@ -34,6 +34,7 @@ Rules :
 
 - Only Paul Feuvraux and Romain Claveau have the lead for economic desicions
 - Only Paul Feuvraux and Roman Claveau have the lead for internal social problems
+- Only Paul Feuvraux and Romain Claveau have the lead for legal decisions 
 
 # Internal social system
 
@@ -43,3 +44,15 @@ Rules :
 - All members must vote
 - For doubt decisions, we can propose referendum to have the opinion of the users
 - Any member can propose a referendum at any moment
+
+# Recruitment
+
+- Only Paul Feuvraux and Romain Claveau can recruit
+- Only
+
+# Because it's cool
+
+- Debian is the best distro' ever
+- Science is love, Science is life
+- We love neko girls too
+- If you like whales, mangas, animes, or Science, we'll fall in love with you
