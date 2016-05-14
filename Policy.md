@@ -11,7 +11,15 @@ Rules :
 - All the project's servers must be run on BSD or Linux.
 - Only free softwares can be installed on project's servers.
 
+### Security
+
+- Passwords must be communicated in email on ProtonMail mail servers
+
 #Ethical
+
+### Encryption
+
+- The Key length must be free
 
 ### Opensource
 
