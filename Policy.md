@@ -38,6 +38,10 @@ Rules :
 - We are not allowed to give datum to any government
 - If we must do it, we have to contact the user(s) concerned before
 
+### Member's privacy
+
+- The private informations of members must be encrypted with the Paul Feuvraux's and Romain Claveau 's private key and stocked on the group server
+
 # Governance
 
 - Only Paul Feuvraux and Romain Claveau have the lead for economic desicions
