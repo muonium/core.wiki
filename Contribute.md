@@ -6,4 +6,4 @@ You can help us to :
 - The translations : https://github.com/quantacloud/translations
 - Quanta Cloud : https://github.com/quantacloud/quantacloud
 - Our AES implementation in JavaScript : https://github.com/quantacloud/AEJS
-- And many others code if you want !
+- And many others code if you want ! https://github.com/quantacloud
