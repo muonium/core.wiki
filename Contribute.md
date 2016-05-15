@@ -1,0 +1,9 @@
+**We're very happy when someone want to help us ! Do not hesitate to contribute please !**
+
+You can help us to : 
+
+- The website : https://github.com/quantacloud/website
+- The translations : https://github.com/quantacloud/translations
+- Quanta Cloud : https://github.com/quantacloud/quantacloud
+- Our AES implementation in JavaScript : https://github.com/quantacloud/AEJS
+- And many others code if you want !
