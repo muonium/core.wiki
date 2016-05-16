@@ -10,6 +10,7 @@ Rules :
 
 - All the project's servers must run on BSD or Linux.
 - Only free softwares can be installed on project's servers.
+- All project's must be coded from zero by ourselves.
 
 ### Security
 
