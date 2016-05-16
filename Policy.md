@@ -20,7 +20,7 @@ Rules :
 
 ### Encryption
 
-- The Key length must be free
+- The key length must be free
 
 ### Opensource
 
