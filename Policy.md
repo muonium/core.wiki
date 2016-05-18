@@ -46,7 +46,7 @@ Rules :
 # Governance
 
 - Only Paul Feuvraux and Romain Claveau have the lead for economic desicions
-- Only Paul Feuvraux and Roman Claveau have the lead for internal social problems
+- Only Paul Feuvraux and Romain Claveau have the lead for internal social problems
 - Only Paul Feuvraux and Romain Claveau have the lead for legal decisions 
 
 # Internal social system
