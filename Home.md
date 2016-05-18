@@ -1,1 +1,1 @@
-Your policy : [here](https://github.com/quantacloud/quantacloud/wiki/Policy)
+Our policy : [here](https://github.com/quantacloud/quantacloud/wiki/Policy)
