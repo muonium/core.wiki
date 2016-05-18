@@ -15,6 +15,7 @@ Rules :
 ### Security
 
 - Passwords must be communicated in email on ProtonMail mail servers
+- Sensible/Private datum of Kantum Technologies or its projects must be sent in email on ProtonMail
 
 #Ethical
 
