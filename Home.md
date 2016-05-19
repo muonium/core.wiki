@@ -1,1 +1,1 @@
-Our policy : [here](https://github.com/quantacloud/quantacloud/wiki/Policy)
+Nowadays, private companies, secrete organizations, and governments privacy on Internet is dying. Quanta Cloud is fighting this phenomenon. We think humans are completely themselves if they have a privacy. Every days, many people use a computer and surf on Internet. Generally, they use Adblock to suppress advertising. But
