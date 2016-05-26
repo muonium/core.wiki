@@ -42,13 +42,13 @@ Rules :
 
 ### Member's privacy
 
-- The private informations of members must be encrypted with the Paul Feuvraux's and Romain Claveau 's private key (RSA - 4096) and stocked on the group server
+- The private informations of members must be encrypted with the Paul Feuvraux's private key (RSA - 4096) and stocked on the group server
 
 # Governance
 
-- Only Paul Feuvraux and Romain Claveau have the lead for economic desicions
-- Only Paul Feuvraux and Romain Claveau have the lead for internal social problems
-- Only Paul Feuvraux and Romain Claveau have the lead for legal decisions 
+- Only Paul Feuvraux has the lead for economic desicions
+- Only Paul Feuvraux has the lead for internal social problems
+- Only Paul Feuvraux has have the lead for legal decisions 
 
 # Internal social system
 
@@ -61,7 +61,7 @@ Rules :
 
 # Recruitment
 
-- Only Paul Feuvraux and Romain Claveau can recruit
+- Only Paul Feuvraux can recruits
 - You must smiling while you work, because we don't work with sad persons
 
 # Because it's cool
