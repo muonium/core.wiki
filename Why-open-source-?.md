@@ -10,4 +10,4 @@ With a community, we can see many possibilities. We can see bigger than if we ar
 
 ### Outside of the people's cupidity
 
-A contributor will never ask you to pay him, the contributor want to contribute because he loves programming. And us, we are building this Quanta Cloud because we defend privacy on the Internet and because we love computing, programming.
+A contributor will never asks you to pay him, the contributor want to contribute because he loves programming. And us, we are building this Quanta Cloud because we defend privacy on the Internet and because we love computing, programming.
