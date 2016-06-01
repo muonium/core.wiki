@@ -1,4 +1,4 @@
-We think create an open source software and open source community is the better thing to do. Knowledge can be shared only if we write books and sales it. With the opensource community, it is different, we don't sale the base features (because how can we pay servers, for example ?), and we share our program. Like that, you can contribute, or copy it and use it on your own machine if you want.
+We think create an open source software and open source community is the better thing to do. Knowledge can be shared only if we write books. With the opensource community, it is the same model, we share our program. Like that, you can contribute, or copy it and use it on your own machine if you want.
 
 ### Without open source, you cannot progress.
 
