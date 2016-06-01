@@ -8,3 +8,7 @@ To wake on the right path, we have written a text which force us to respect some
 
 # Get involved
 You can contribute to the code, translation, the crypgraphy library (AES in JavaScript), website, and others : [here](https://github.com/quantacloud/quantacloud/wiki/Contribute).
+
+# Why opensource ?
+
+We wrote an little text who explains why we use opensource : [here](https://github.com/quantacloud/core/wiki/Why-open-source-%3F)
