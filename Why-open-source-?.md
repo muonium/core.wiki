@@ -6,7 +6,7 @@ With opensource, you can learn how works a program, how can implement cryptograp
 
 ### Our own progression
 
-With a community, we can see many possibilities. We can see bigger than if we are alone. Because a contributor will make a small contribution, and an other contributor will make an another small contribution, and if you add 1+1+1+1+1... You can get a big number of contributors, therefore, you can get a big support.
+With a community, we can see many possibilities. We can see bigger than if we are alone. Because a contributor will make a small contribution, and an other contributor will make an another small contribution, and if you add 1+1+1+1+1... You can get a big number of contributors, therefore, you get a big support.
 
 ### Outside of the people's cupidity
 
