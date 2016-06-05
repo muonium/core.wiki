@@ -25,7 +25,7 @@ Rules :
 
 ### Opensource
 
-- All projects must be published in Gnu GPL version 3 or Apache License version 2.0
+- All projects must be published in Gnu GPL version 3 or Apache License version 2.0 or LGPL version 3
 - Libraries must be published in Apache License version 2.0
 
 ## Privacy
