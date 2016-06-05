@@ -19,7 +19,7 @@ Rules :
 
 #Ethical
 
-### Encryption
+### Crytography
 
 - The key length must be free
 
