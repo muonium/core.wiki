@@ -3,7 +3,6 @@ Rules :
 - ALL MEMBERS AT KANTUM TECHNOLOGIES MUST COMPLY THIS POLICY
 - THIS POLICY MUST BE APPLIED ON ALL PROJECTS OF KANTUM TECHNOLOGIES AND THE KANTUM TECHNOLOGIES GROUP
 - NO RULE CAN CONTRADICT AN ANOTHER RULE
-  - test
 
 #Technical
 
@@ -26,7 +25,10 @@ Rules :
 
 ### Opensource
 
-- All projects must be published in Gnu GPL version 3 or Apache License version 2.0 or LGPL version 3
+- All projects must be published in :
+ - LGPL version 3
+ - Or GPL version 3
+ - Or Apache License version 2
 - Libraries must be published in Apache License version 2.0
 
 ## Privacy
