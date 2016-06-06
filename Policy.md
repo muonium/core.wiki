@@ -51,7 +51,7 @@ Rules :
 
 - Only Paul Feuvraux has the lead for economic desicions
 - Only Paul Feuvraux has the lead for internal social problems
-- Only Paul Feuvraux has have the lead for legal decisions 
+- Only Paul Feuvraux has the lead for legal decisions 
 
 # Internal social system
 
