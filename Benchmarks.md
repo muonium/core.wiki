@@ -32,7 +32,7 @@
 	Thread Count: 2
 	Characteristics:
 		64-bit capable
-`model name	: Pentium(R) Dual-Core CPU       T4200  @ 2.00GHz
+`model name	: Pentium(R) Dual-Core CPU       T4200  @ 2.00GHz`
 
 ### Statistics (approximatively)
 - 640,0 bytes --> less than 1 second
