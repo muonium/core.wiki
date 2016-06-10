@@ -1,4 +1,5 @@
 # EASYNOTE SL45
+Note that this computer is old than 7 or 10 years.
 ### System Information
 	Manufacturer: Packard Bell BV
 	Product Name: EASYNOTE SL45
