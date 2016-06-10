@@ -1,0 +1,35 @@
+# EASYNOTE SL45
+### System Information
+	Manufacturer: Packard Bell BV
+	Product Name: EASYNOTE SL45
+	Version: LX.B060X.007
+	Serial Number: 123091230139
+	UUID: 3C8E1400-0023-8B93-74F6-4E45435F4349
+	Wake-up Type: Power Switch
+	SKU Number: Not Specified
+	Family: Not Specified
+### Processor Information
+	Socket Designation: Micro-FCPGA
+	Type: Central Processor
+	Family: Other
+	Manufacturer: Intel Corporation
+	ID: 7A 06 01 00 FF FB EB BF
+	Version: CPU Version
+	Voltage: 1.0 V
+	External Clock: 200 MHz
+	Max Speed: 2000 MHz
+	Current Speed: 2000 MHz
+	Status: Populated, Enabled
+	Upgrade: None
+	L1 Cache Handle: 0x0005
+	L2 Cache Handle: 0x0006
+	L3 Cache Handle: Not Provided
+	Serial Number: Not Specified
+	Asset Tag: Not Specified
+	Part Number: Not Specified
+	Core Count: 2
+	Core Enabled: 2
+	Thread Count: 2
+	Characteristics:
+		64-bit capable
+-- model name	: Pentium(R) Dual-Core CPU       T4200  @ 2.00GHz
