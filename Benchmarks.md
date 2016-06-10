@@ -36,5 +36,5 @@
 
 ### Statistics (approximatively)
 - 640,0 Bytes (a .txt) --> less than 1 second
-- 457,3 KB (a LXDE theme for GUI)--> between 2 and 3 seconds
-- 7,8 MB (a .deb) --> between 18 and 20 seconds
+- 457,3 KB (a theme)--> between 2 and 3 seconds
+- 7,8 MB (a music) --> between 18 and 20 seconds
