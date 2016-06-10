@@ -1,5 +1,5 @@
 # EASYNOTE SL45
-**Note that this computer is old than 10 years approximatively, and that this EASYNOTE SL45's benchmark was made in 2016.**
+**Note that this computer is old than approximately 10 years, and that this EASYNOTE SL45's benchmark was made in 2016.**
 ### System Information
 	Manufacturer: Packard Bell BV
 	Product Name: EASYNOTE SL45
@@ -35,7 +35,7 @@
 		64-bit capable
 `model name	: Pentium(R) Dual-Core CPU       T4200  @ 2.00GHz`
 
-### Statistics (approximatively)
+### Statistics (approximately)
 - 640,0 Bytes (a medium text file) --> less than 1 second
 - 457,3 KB (a theme)--> between 2 and 3 seconds
 - 7,8 MB (a music) --> between 18 and 20 seconds
