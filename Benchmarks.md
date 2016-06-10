@@ -33,3 +33,8 @@
 	Characteristics:
 		64-bit capable
 `model name	: Pentium(R) Dual-Core CPU       T4200  @ 2.00GHz
+
+### Statistics (approximatively)
+- 640,0 bytes --> less than 1 second
+- 457,3 bytes --> between 2 and 3 seconds
+- 7,8 MB --> between 18 and 20 seconds
