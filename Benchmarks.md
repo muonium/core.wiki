@@ -35,6 +35,6 @@
 `model name	: Pentium(R) Dual-Core CPU       T4200  @ 2.00GHz`
 
 ### Statistics (approximatively)
-- 640,0 Bytes --> less than 1 second
-- 457,3 KB --> between 2 and 3 seconds
-- 7,8 MB --> between 18 and 20 seconds
+- 640,0 Bytes (a .txt) --> less than 1 second
+- 457,3 KB (a LXDE theme for GUI)--> between 2 and 3 seconds
+- 7,8 MB (a .deb) --> between 18 and 20 seconds
