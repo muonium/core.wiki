@@ -43,4 +43,4 @@
 - 7,8 MB (a music) --> between 18 and 20 seconds
 
 ### Conclusion 
-We can see that with a old computer, uploading a music, or several images is partially long. Nowadays, only a few of people have this kind of old computer. With a Rasberry PI 2, you can encrypt faster, because this computer has a CPU quad core 900Mhz. Therefore, imagine with a Intel Core I3, I5 and others, you will get a small encryption time. And, with the continuity of the computing evolution, the encryption time will be reduce more and more.
+We can see that with a old computer, uploading a music, or several images is partially long. Nowadays, only a few of people have this kind of old computer. With a Rasberry PI 2, you can encrypt faster, because this computer has a CPU **quad core** 900Mhz. Therefore, imagine with a Intel Core I3, I5 and others, you will get a small encryption time. And, with the continuity of the computing evolution, the encryption time will be reduce more and more.
