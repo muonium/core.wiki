@@ -1,3 +1,5 @@
+**This wiki page is here to know, approximately, how much time is required to encrypt files.**
+
 # EASYNOTE SL45
 **Note that this computer is old than approximately 10 years, and that this EASYNOTE SL45's benchmark was made in 2016.**
 ### System Information
