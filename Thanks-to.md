@@ -6,5 +6,5 @@
 - Olivier : thanks for your Spanish translation corrections.
 - Teachers of BTS SN IR : thanks for your time and your advices.
 
-### Thanks to these persons who help us actually : 
+### Thanks to these persons who help us currently  : 
 - Andy Yen : thanks for your advices and your time.
