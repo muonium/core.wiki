@@ -3,7 +3,7 @@
 - Romain Claveau : thanks to start Quanta Cloud with us and thanks for AEjS.
 - Arnaud : thanks for the design.
 - Quentin : thanks for your base code.
-- Olivier : thanks for your Spain translation corrections.
+- Olivier : thanks for your Spanish translation corrections.
 - Teachers of BTS SN IR : thanks for your time and your advices.
 
 ### Thanks to these persons who help us actually : 
