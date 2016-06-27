@@ -7,4 +7,4 @@
 - Teachers of BTS SN IR : thanks for your time and your advices.
 
 ### Thanks to these persons who help us actually : 
-- Andy Yen : thanks for your advices.
+- Andy Yen : thanks for your advices and your time.
