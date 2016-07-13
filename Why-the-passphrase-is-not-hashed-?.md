@@ -6,4 +6,4 @@ When we will create the company, we will be able to hash the passphrase, because
 
 # I have an information for you
 
-If you are a jurist, let us know if there is a better solution.
+If you are a jurist, let us know if there is a better solution at quantacloud@protonmail.ch
