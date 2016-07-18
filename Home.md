@@ -3,7 +3,7 @@ Nowadays, private companies, secrete organizations, and governments are killing 
 So, there isn't many solutions to keep your privacy, excepted if you know how to use cryptography. To solve this problem, we are building Quanta Cloud, to keep our and your datum in safe by encryption.
 
 # Ethical
-To wake on the right path, we have written a text which force us to respect some rules : [here](https://github.com/quantacloud/quantacloud/wiki/Policy).
+To wake on the right path, we have written a text which force us to respect some rules : [here](https://quantacloud.github.io).
 
 # Get involved
 You can contribute to the code, translation, the crypgraphy library (AES in JavaScript), website, and others : [here](https://github.com/quantacloud/quantacloud/wiki/Contribute).
