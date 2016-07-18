@@ -67,13 +67,6 @@ Rules :
 - Only Paul Feuvraux can recruits
 - You must smiling while you work, because we don't work with sad persons
 
-# Because it's cool
-
-- Debian is the best distro' ever
-- Science is love, Science is life
-- We love neko girls too
-- If you like whales, mangas, animes, or Science, we'll fall in love with you
-
 # Global
 
 - Smile with your best mood to write the best code and make a cool cohesion between the Quanta Cloud's members.
