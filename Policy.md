@@ -65,7 +65,6 @@ Rules :
 # Recruitment
 
 - Only Paul Feuvraux can recruits
-- You must smiling while you work, because we don't work with sad persons
 
 # Global
 
