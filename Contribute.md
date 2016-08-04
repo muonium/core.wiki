@@ -2,7 +2,7 @@
 
 You can help us to : 
 
-- The website : https://github.com/muoniumcloud/website
-- The translations : https://github.com/muoniumcloud/translations
-- Quanta Cloud : https://github.com/muoniumcloud/quantacloud
-- And other repositories if you want ! https://github.com/muoniumcloud
+- The website : https://github.com/muonium/website
+- The translations : https://github.com/muonium/translations
+- Muonium : https://github.com/muonium/core
+- And other repositories if you want ! https://github.com/muonium
