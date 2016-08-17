@@ -2,7 +2,7 @@ We think create an open source software and open source community is the better 
 
 ### Without open source, you cannot progress.
 
-With opensource, you can learn how works a program, how can implement cryptography in a web project, etc. And, with a community, you make great things (example : **GNU**/Linux).
+With opensource, you can learn how works a program, how implement cryptography in a web project, etc. And, with a community, you make great things (example : **GNU**/Linux).
 
 ### Our own progression
 
