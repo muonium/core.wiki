@@ -1,4 +1,4 @@
-We have not the money to deploy Muonium Cloud in Switzerland, and we don't want to get some problems with the french legislation. Therefore, for now, we will not hash the passphrase.
+We have not the money to deploy Muonium in Switzerland, and we don't want to get some problems with the french legislation. Therefore, for now, we will not hash the passphrase.
 
 # So, when ?
 
