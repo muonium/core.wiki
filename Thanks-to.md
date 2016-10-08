@@ -1,6 +1,5 @@
 ### Thanks to these persons who helped us : 
 
-- Romain Claveau : thanks to start Muonium with us.
 - Arnaud : thanks for the design.
 - Quentin : thanks for your base code.
 - Olivier : thanks for your Spanish translation corrections.
@@ -8,3 +7,4 @@
 
 ### Thanks to these persons who help us currently  : 
 - Andy Yen : thanks for your advices and your time.
+- Romain Claveau : thanks to start Muonium with us, and for your contributions.
