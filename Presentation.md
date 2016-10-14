@@ -64,4 +64,4 @@ We'll also launch some others projects (only if we recruit developers) to protec
 - Olivier : For a part of the Spanish translation corrections
 - Andy Yen (http://protonmail.com/about) : for his time and advices
 
-**Andy Yen give just to us some advices, he's not a part of the core team.**
+**Andy Yen gives just to us some advices, he's not a part of the core team.**
