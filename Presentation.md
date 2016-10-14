@@ -6,7 +6,7 @@ Muonium was created to protect the users privacy on the Internet, especially for
 
 Therefore, we created Muonium, an encrypted cloud storage.
 
-We wrote an ethical text (muonium.github.io), to walk on the right path.
+We wrote an ethical text (http://muonium.github.io), to walk on the right path.
 
 # Technical overview
 
