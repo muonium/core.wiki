@@ -63,4 +63,5 @@ We'll also launch some others projects (only if we recruit developers) to protec
 - Teachers of the higher technician diploma : for their time and advices
 - Olivier : For a part of the Spanish translation corrections
 - Andy Yen (http://protonmail.com/about) : for his time and advices
+
 **Andy Yen give just to us some advices, he's not a part of the core team.**
