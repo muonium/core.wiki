@@ -56,9 +56,10 @@ If we get enough popularity, we'll make conferences, make petitions, we will act
 We'll also launch some others projects (only if we recruit developers) to protect online privacy.
 
 # Thanks to
-Romain Claveau (http://github.com/Ne0blast) : to start Muonium with us and to contribute to the project with your advices.
-Quentin Thomas : for the base code
-Arnaud Defay : for a part of the design
-Teachers of the higher technician diploma : for their time and advices
-Olivier : For a part of the Spanish translation corrections
-Andy Yen (http://protonmail.com/about) : for his time and advices
+- Romain Claveau (http://github.com/Ne0blast) : to start Muonium with us and to contribute to the project with your advices.
+- Quentin Thomas : for the base code
+- Arnaud Defay : for a part of the design
+- Teachers of the higher technician diploma : for their time and advices
+- Olivier : For a part of the Spanish translation corrections
+- Andy Yen (http://protonmail.com/about) : for his time and advices
+**Andy Yen give just to us some advices, he's not a part of the core team.**
