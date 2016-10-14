@@ -19,6 +19,7 @@ Therefore, only the user (you) will be able to access to its files. Even the Muo
 About the storage system, we will use GlusterFS, to store a massive data quantity (some petabytes).
 
 Muonium is fully opensource : http://github.com/muonium
+
 Check our website if you want : http://muonium.ch
 
 We're looking for contributors, because we want to create a community around our project (we haven't any community yet). This opensource community will be able to help us to grow up correctly, with many different points of view. Currently, we're only three, whose one of us is the only developer of the core team (Dylan Clement on http://github.com/hitoshi54), so, we have only three points of view, therefore, we cannot find the better way to solve a problem, or to develop an idea. Our vision is restricted, limited.
