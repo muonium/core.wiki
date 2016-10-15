@@ -28,7 +28,7 @@ We're looking for contributors, because we want to create a community around our
 
 We will launch a private beta around December, to show our work to some persons who are interested about our project. If we consider that enough persons are interested about our project, we will launch a kickstarter crowdfunding in February. The private beta will be very ugly, due to our focus on the features.
 
-The money will allow us to create the company, to buy and install servers, and to allow us to dedicate our whole time on it. At the same time than the company creation, we will start the enterprise support, of course, the project will provides paid plans, but to allow us to deliver more storage space for the users, we have to make money, and to live thanks to this project, we also have to make money, but to make money, we do not want to force the user to pay, because the user haven't to pay for a privacy on Internet. 
+The money will allow us to create the company, to buy and install servers, and to allow us to dedicate our whole time on it. At the same time than the company creation, we will start the enterprise support, of course, the project will provide paid plans, but to allow us to deliver more storage space for the users, we have to make money, and to live thanks to this project, we also have to make money, but to make money, we do not want to force the user to pay, because the user haven't to pay for a privacy on Internet. 
 Therefore, the best way, is to contact an incubator and to create an enterprise support, we'll use the both solutions.
 
 Currently, and until we create the company, we can not hash the passphrases (Due to the French laws, we do not want to go in jail), therefore, we will wait to be able to create the company to hash all the passphrases.
@@ -55,7 +55,7 @@ If you are be able to help us about the cryptography laws (whatever the State), 
 
 #What next ?
 If we get enough popularity, we'll make conferences, make petitions, we will act with several organizations non-governmental to make a better world.
-We'll also launch some others projects (only if we recruit developers) to protect online privacy.
+We'll also launch some other projects (only if we recruit developers) to protect online privacy.
 
 # Thanks to
 - **Romain Claveau** (http://github.com/Ne0blast) : to start Muonium with us and to contribute to the project with your advices.
