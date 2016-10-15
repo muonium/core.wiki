@@ -49,6 +49,7 @@ All of this text isn't something to become famous or to get money, we want to bu
 
 
 # Run
+We cannot deploy Muonium in France, due to the French cryptography laws.
 We will perhaps deploy Muonium in Estonia, Lithuania, or Germany, we don't know yet. Switzerland disappointed us.
 If you are be able to help us about the cryptography laws (whatever the State), tell us what you think about, if we can deploy Muonium in it or no. :)
 
