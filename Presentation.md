@@ -31,7 +31,7 @@ We will launch a private beta around December, to show our work to some persons 
 The money will allow us to create the company, to buy and install servers, and to allow us to dedicate our whole time on it. At the same time than the company creation, we will start the enterprise support, of course, the project will provides paid plans, but to allow us to deliver more storage space for the users, we have to make money, and to live thanks to this project, we also have to make money, but to make money, we do not want to force the user to pay, because the user haven't to pay for a privacy on Internet. 
 Therefore, the best way, is to contact an incubator and to create an enterprise support, we'll use the both solutions.
 
-Currently, and until we create the company, we can not encrypt hash the passphrases (Due to the French laws, we do not want to go in jail), therefore, we will wait to be able to create the company to hash all the passphrases.
+Currently, and until we create the company, we can not hash the passphrases (Due to the French laws, we do not want to go in jail), therefore, we will wait to be able to create the company to hash all the passphrases.
 
 # About us
 
