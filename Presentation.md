@@ -2,7 +2,7 @@ Muonium is an encrypted cloud, created against the GAYFAM, governments... and to
 
 # Ethical
 
-Muonium was created to protect the users privacy on the Internet, especially for the cloud storage. We want to build a secure Internet. We think that the privacy is a fundamental right, a human is defined by its private life, its personality and mind, and some others things, but that isn't the subject...
+Muonium was created to protect the users privacy on the Internet, especially for the cloud storage. We want to build a secure Internet. We think that the privacy is a fundamental right, a human is defined by its private life, its personality and mind, and some other things, but that isn't the subject...
 
 Therefore, we created Muonium, an encrypted cloud storage.
 
