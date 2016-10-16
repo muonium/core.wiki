@@ -66,3 +66,6 @@ We'll also launch some other projects (only if we recruit developers) to protect
 - **Andy Yen** (http://protonmail.com/about) : for his time and advices
 
 **Andy Yen gives just to us some advices, he's not a part of the core team.**
+
+[facebook](https://facebook.com/muoniumcloud/)
+[twitter](https://twitter.com/muoniumcloud/)
