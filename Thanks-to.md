@@ -6,5 +6,5 @@
 - Teachers of BTS SN IR : thanks for your time and your advices.
 
 ### Thanks to these persons who help us currently  :
-- Romain Claveau : thanks to start Muonium with us, and for your contributions. 
-- Andy Yen : thanks for your advices and your time.
+- (Romain Claveau)[https://github.com/Ne0Blast] : thanks to start Muonium with us, and for your contributions. 
+- (Andy Yen)[https://protonmail.ch/about] : thanks for your advices and your time.
