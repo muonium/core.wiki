@@ -12,3 +12,6 @@ You can contribute to the code, translation, the crypgraphy library (AES in Java
 # Why opensource ?
 
 We wrote a little text to explain why we use opensource : [here](https://github.com/quantacloud/core/wiki/Why-open-source-%3F)
+
+# Thanks to
+(here)[https://github.com/muonium/core/wiki/Thanks-to]
