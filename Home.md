@@ -1,7 +1,7 @@
 # Introduction
 Nowadays, private companies, secrete organizations, and governments are killing privacy on Internet. Muonium is fighting this phenomenon.
 
-There isn't many solutions to keep your privacy, excepted if you know how to use cryptography. To solve this problem, we are building Muonium, to keep our and your datum in safe by encryption.
+There aren't many solutions to protect your privacy, except if you know how to use cryptography. To solve this problem we are building Muonium, to keep your datum safe through encryption.
 
 # Ethical
 To wake on the right path, we have written a text which force us to respect some rules : [here](https://muonium.github.io).
