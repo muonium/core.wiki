@@ -20,7 +20,7 @@ Therefore, the CEK is encrypted stored in the database, and the KEK is double-ha
 - The CEK is got from the database, decrypted and base64 encoded stored in a cookie.
 
 ## Encryption Decryption
-- The CEK is internally decoded in a variable in the decryption function; the CEK encrypt the file.
+- The CEK is internally decoded in a variable in the decryption function; the CEK encrypts the file.
 - Once encrypted by the CEK, the file is sent to the servers.
 
 ## "Passphrase" change
