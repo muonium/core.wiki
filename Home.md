@@ -13,5 +13,9 @@ You can contribute to the code, translation, the crypgraphy library (AES in Java
 
 We wrote a little text to explain why we use opensource : [here](https://github.com/quantacloud/core/wiki/Why-open-source-%3F)
 
+# Cryptography implementation details
+
+You can go [here](https://github.com/muonium/core/wiki/Crypto-details).
+
 # Thanks to
 [Here, we thank some people who help/helped us.](https://github.com/muonium/core/wiki/Thanks-to)
