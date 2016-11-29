@@ -16,4 +16,22 @@
 Therefore, the CEK is encrypted stored in the database, and the KEK is double-hashed in the database. That's why strictly nobody can decrypt the files: because the keys are strongly protected from everyone expect the user itself.
 
 ## Connection
-- The KEK is got from the database, and base64 encoded stored in a cookie. We encode the KEK
+- The KEK is got from the database, and base64 encoded stored in a cookie. 
+- The CEK is got from the database, decrypted and base64 encoded stored in a cookie.
+
+## Encryption Decryption
+- The CEK is internally decoded in a variable in the decryption function; the CEK encrypt the file.
+- Once encrypted by the CEK, the file is sent to the servers.
+
+## "Passphrase" change
+- The CEK is got, decrypted and base64 encoded ine a cookie.
+- The user re-defines its passphrase (alias "KEK").
+- Once re-defined, the KEK (or "passphrase") encrypts the CEK.
+- The CEK and the KEK are save to the servers.
+
+## Reset the CEK and the KEK
+- All the files/folders are deleted.
+- A new CEK is generated.
+- The user re-defines its passphrase (or "KEK").
+
+We encode the KEK and the CEK before storing it in a cookie because virus can read the cookies. But don't often knows decode a base64 encoded content.
