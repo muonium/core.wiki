@@ -35,4 +35,4 @@ Therefore, the CEK is encrypted stored in the database, and the KEK is double-ha
 - A new CEK is generated.
 - The user re-defines its passphrase (or "KEK").
 
-We encode the KEK and the CEK before storing them in a cookie because virus can read the cookies. But not often knows decode a base64 encoded content.
+We encode the KEK and the CEK before storing them in a cookie because virus can read the cookies. But not often know decode a base64 encoded content.
