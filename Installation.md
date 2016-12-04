@@ -4,7 +4,7 @@
 - PHP 5.6
 
 # Procedure
-1. git clone https://github.com/muonium/core.git at the root of your configuration and create a folder called nova at the same level of core.git
+1. git clone https://github.com/muonium/core.git at the root of your configuration and create a folder called nova at the same level with core.git
 2. create a database named "cloud"
 3. create an user for the "cloud" database, give it all the privileges
 4. configure core/config/confDB.php like this:
