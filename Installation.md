@@ -6,6 +6,7 @@
 # Procedure
 1. git clone https://github.com/muonium/core.git at the root of your configuration and create a folder called nova at the same level with core.git
 
+|
 -root
    -/core
    -/nova
