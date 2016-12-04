@@ -8,7 +8,9 @@
 
 
 ----root
+
     -----/core
+
     -----/nova
 
 2. create a database named "cloud"
