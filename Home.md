@@ -15,7 +15,7 @@ We wrote a little text to explain why we use opensource : [here](https://github.
 
 # Cryptography implementation details
 
-You can go [here](https://github.com/muonium/core/wiki/Crypto-details).
+You can go [here](https://github.com/muonium/core/wiki/Cryptography-details).
 
 # Thanks to
 [Here, we thank some people who help/helped us.](https://github.com/muonium/core/wiki/Thanks-to)
