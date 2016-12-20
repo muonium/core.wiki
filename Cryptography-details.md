@@ -11,6 +11,7 @@
 # Process
 ## Registration
 - A first key, let's call it "CEK" for "Content Encryption Key" is generated, this key will be used to proceed to the key derivation.
+
 `var key = sjcl.misc.pbkdf2(cek, salt, 2000, 256);
 `
 - Next, the "passphrase" is considered as the "KEK" for "Key Encryption Key", the KEK encrypts the CEK before being stored in the database. 
