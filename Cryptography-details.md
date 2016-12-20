@@ -25,18 +25,18 @@ Therefore, the CEK is encrypted under the KEK and stored in the database, and th
 - Store the CEK and the KEK locally.
 
 ## Encryption Decryption
-1. Generation of a random salt:
+- Generation of a random salt:
 ```javascript
 var salt = sjcl.random.randomWords(2); //2*4=16 bytes
 ```
-2. Use the CEK and the salt proceed to a key derivation:
+- Use the CEK and the salt proceed to a key derivation:
 ```javascript
 //Strengthen by factor: 2000
 //Key size: 256 bits 
 var key = sjcl.misc.pbkdf2(cek, salt, 2000, 256);
 var enc = new sjcl.cipher.aes(key);
 ```
-3. Encrypt the file:
+- Encrypt the file:
 ```javascript
 var iv = sjcl.random.randomWords(4); //4*4=16 bytes
 var aDATA = sjcl.random.randomWords(1);
