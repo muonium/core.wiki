@@ -38,7 +38,7 @@ var enc = new sjcl.cipher.aes(key);
 ```
 3. Encrypt the file:
 ```javascript
-var iv = sjcl.random.randomWords(4); 4*4=16 bytes
+var iv = sjcl.random.randomWords(4); //4*4=16 bytes
 var aDATA = sjcl.random.randomWords(1);
 //the chunk have to be a bitsArray
 //Tag (authentication data) length: 128
