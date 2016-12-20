@@ -22,8 +22,7 @@
 Therefore, the CEK is encrypted under the KEK and stored in the database, and the KEK is double-hashed in the database. That's why strictly nobody can decrypts the files: because the keys are strongly protected from everyone expect the user itself.
 
 ## Connection
-- The KEK is got from the database, and base64 encoded stored in a cookie. 
-- The CEK is got from the database, decrypted and base64 encoded stored in a cookie.
+- Store the CEK and the KEK locally.
 
 ## Encryption Decryption
 1. Generation of a random salt:
