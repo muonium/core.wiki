@@ -10,7 +10,9 @@
 
 # Process
 ## Registration
-- A first key, let's call it "CEK" for "Content Encryption Key" is generated, this key will be used to encrypt the file.
+- A first key, let's call it "CEK" for "Content Encryption Key" is generated, this key will be used to proceed to the key derivation.
+`var key = sjcl.misc.pbkdf2(cek, salt, 2000, 256);
+`
 - Next, the "passphrase" is considered as the "KEK" for "Key Encryption Key", the KEK encrypts the CEK before being stored in the database. 
 
 Therefore, the CEK is encrypted stored in the database, and the KEK is double-hashed in the database. That's why strictly nobody can decrypts the files: because the keys are strongly protected from everyone expect the user itself.
@@ -44,9 +46,8 @@ return chunk;
 
 
 ## "Passphrase" change
-- The CEK is got, decrypted and base64 encoded in a cookie.
 - The user re-defines his passphrase (alias "KEK").
-- Once re-defined, the KEK (or "passphrase") encrypts the CEK.
+- Once re-defined, the KEK (or "passphrase") encrypts the current CEK.
 - The CEK and the KEK are saved to the servers.
 
 ## Reset the CEK and the KEK
