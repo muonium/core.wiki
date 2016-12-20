@@ -49,6 +49,7 @@ return chunk;
 
 
 ## "Passphrase" change
+- The CEK is decrypted locally.
 - The user re-defines his passphrase (alias "KEK").
 - Once re-defined, the KEK (or "passphrase") encrypts the current CEK.
 - The CEK and the KEK are saved to the servers.
