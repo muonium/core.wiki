@@ -20,14 +20,34 @@ Therefore, the CEK is encrypted stored in the database, and the KEK is double-ha
 - The CEK is got from the database, decrypted and base64 encoded stored in a cookie.
 
 ## Encryption Decryption
-- The CEK is internally decoded in a variable in the decryption function; the CEK encrypts the file.
-- Once encrypted by the CEK, the file is sent to the servers.
+1. Generation of a random salt:
+```javascript
+var salt = sjcl.random.randomWords(2); //2*4=16 bytes
+```
+2. Use the CEK and the salt proceed to a key derivation:
+```javascript
+//Strengthen by factor: 2000
+//Key size: 256 bits 
+var key = sjcl.misc.pbkdf2(cek, salt, 2000, 256);
+var enc = new sjcl.cipher.aes(key);
+```
+3. Encrypt the file:
+```javascript
+var iv = sjcl.random.randomWords(4); 4*4=16 bytes
+var aDATA = sjcl.random.randomWords(1);
+//the chunk have to be a bitsArray
+//Tag (authentication data) length: 128
+var chunk = sjcl.mode.gcm.encrypt(enc, chunk, iv, aDATA, 128)
+var chunk = sjcl.codec.base64.fromBits(chunk);
+return chunk;
+```
+
 
 ## "Passphrase" change
-- The CEK is got, decrypted and base64 encoded ine a cookie.
-- The user re-defines its passphrase (alias "KEK").
+- The CEK is got, decrypted and base64 encoded in a cookie.
+- The user re-defines his passphrase (alias "KEK").
 - Once re-defined, the KEK (or "passphrase") encrypts the CEK.
-- The CEK and the KEK are save to the servers.
+- The CEK and the KEK are saved to the servers.
 
 ## Reset the CEK and the KEK
 - All the files/folders are deleted.
