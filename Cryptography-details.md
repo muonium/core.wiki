@@ -8,6 +8,9 @@
 ## Bits
 - 256 only
 
+## Tag length (authentication data) 
+- 128 only
+
 # Process
 ## Registration
 - A first key, let's call it "CEK" for "Content Encryption Key" is generated, this key will be used to proceed to the key derivation.
