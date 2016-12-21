@@ -24,7 +24,7 @@ Therefore, the CEK is encrypted under the KEK and stored in the database, and th
 ## Connection
 - Store the CEK and the KEK locally.
 
-## Encryption Decryption
+## Encryption & Decryption
 - Generation of a random salt:
 ```javascript
 var salt = sjcl.random.randomWords(2); //2*4=16 bytes
@@ -43,7 +43,16 @@ var aDATA = sjcl.random.randomWords(1);
 //the chunk have to be a bitsArray
 //Tag (authentication data) length: 128
 var chunk = sjcl.mode.gcm.encrypt(enc, chunk, iv, aDATA, 128)
-var chunk = sjcl.codec.base64.fromBits(chunk);
+
+var pack = function(chunk, auth_data, initVector, s){
+ var chunk = sjcl.codec.base64.fromBits(chunk);
+ var auth_data = sjcl.codec.base64.fromBits(auth_data);
+ var initVector = sjcl.codec.base64.fromBits(initVector);
+ var s = sjcl.codec.base64.fromBits(s);
+ var t = chunk+auth_data+initVector+s;
+ return t;
+}
+
 return chunk+aDATA+iv+salt;
 ```
 
