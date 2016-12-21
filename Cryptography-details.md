@@ -44,7 +44,7 @@ var aDATA = sjcl.random.randomWords(1);
 //Tag (authentication data) length: 128
 var chunk = sjcl.mode.gcm.encrypt(enc, chunk, iv, aDATA, 128)
 var chunk = sjcl.codec.base64.fromBits(chunk);
-return chunk;
+return chunk+aDATA+iv+salt;
 ```
 
 
