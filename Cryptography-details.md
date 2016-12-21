@@ -38,6 +38,9 @@ var enc = new sjcl.cipher.aes(key);
 ```
 - Encrypt the file:
 ```javascript
+
+var letsEncrypt = function(chunk, enc){
+
 var iv = sjcl.random.randomWords(4); //4*4=16 bytes
 var aDATA = sjcl.random.randomWords(1);
 //the chunk have to be a bitsArray
@@ -52,8 +55,7 @@ var pack = function(chunk, auth_data, initVector, s){
  var t = chunk+auth_data+initVector+s;
  return t;
 }
-
-return chunk+aDATA+iv+salt;
+return pack(chunk, aDATA, iv, salt);}
 ```
 
 
