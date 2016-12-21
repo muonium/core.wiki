@@ -38,7 +38,7 @@ var enc = new sjcl.cipher.aes(key);
 ```
 - Encrypt the file:
 ```javascript
-
+//This is an example, checkout public/js/interface/modules/Encryption.js to see our current implementation
 var letsEncrypt = function(chunk, enc){
 
 var iv = sjcl.random.randomWords(4); //4*4=16 bytes
