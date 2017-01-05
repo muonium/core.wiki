@@ -23,6 +23,7 @@
 - Get the CEK
 - Try to decrypt the CEK under the passphrase
 - if fail --> bad passphrase
+- if success --> store it locally
 
 ## Encryption & Decryption
 ### Key derivation
