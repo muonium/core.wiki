@@ -6,6 +6,6 @@ You can help us to :
 - The translations : https://github.com/muonium/translations
 - Muonium : https://github.com/muonium/core
 - And other repositories if you want ! https://github.com/muonium
-- SJCL : http://bitwiseshiftleft.github.io/
+- SJCL : http://bitwiseshiftleft.github.io/sjcl/
 
 Normally, each project have its own CONTRIBUTING.md file. If doesn't, then open an issue please.
