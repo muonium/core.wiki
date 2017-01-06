@@ -10,6 +10,7 @@ It should be like that :
 ![](http://i.imgur.com/rTJgQUL.png)  
 
 Once your files uploaded you can right-click on them to edit their properties or download :  
+
 ![](http://i.imgur.com/GJi9Laq.png)  
 
 
