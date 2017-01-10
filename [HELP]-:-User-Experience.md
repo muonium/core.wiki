@@ -15,7 +15,7 @@ Once your files uploaded you can right-click on them to edit their properties or
 
 ![](http://i.imgur.com/GJi9Laq.png)  
 
-# Some shortcuts that can help you :  
+# Some shortcuts which can help you :  
 
 | shortcut          | action                           |
 |-------------------|----------------------------------|
