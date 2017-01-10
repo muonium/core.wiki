@@ -2,7 +2,7 @@
 
 First, you need to connect to your account here :   [photon.muonium.ch](https://photon.muonium.ch/)  
 
-# Basis
+# Basics
 
 ### From the "General" tab you can upload your files and create folder to clean your space.
 
@@ -14,5 +14,20 @@ It should be like that :
 Once your files uploaded you can right-click on them to edit their properties or download :  
 
 ![](http://i.imgur.com/GJi9Laq.png)  
+
+# Some shortcuts that can help you :  
+
+| shortcut          | action                           |
+|-------------------|----------------------------------|
+| [ESC]             | hide the active content - cancel |
+| [DEL OR CTRL + T] | Move to trash                    |
+| [CTRL + A]        | Select all files and folder      |
+| [ARROW KEYS]      | Move between files               |
+| [CTRL + C]        | Copy                             |
+| [CTRL + V]        | Paste                            |
+| [CTRL + X]        | Cut                              |
+| [ENTER]           | Download or enter in the folder  |
+| [CTRL + S]        | Download the selected items      |
+| [RETURN]          | Going back                       |
 
 
