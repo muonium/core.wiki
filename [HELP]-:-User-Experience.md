@@ -20,14 +20,14 @@ Once your files uploaded you can right-click on them to edit their properties or
 | shortcut          | action                           |
 |-------------------|----------------------------------|
 | [ESC]             | hide the active content - cancel |
-| [DEL OR CTRL + T] | Move to trash                    |
+| [CTRL + R]        | Move to trash                    |
 | [CTRL + A]        | Select all files and folder      |
 | [ARROW KEYS]      | Move between files               |
 | [CTRL + C]        | Copy                             |
 | [CTRL + V]        | Paste                            |
 | [CTRL + X]        | Cut                              |
 | [ENTER]           | Download or enter in the folder  |
-| [CTRL + S]        | Download the selected items      |
 | [RETURN]          | Going back                       |
-
+| [CTRL + I]        | Reverse the selection            |
+| [DEL]             | Delete the item without move to trash |
 
