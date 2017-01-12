@@ -27,6 +27,8 @@
 - if fail --> bad passphrase
 - if success --> store it locally
 
+![](https://img.lght.pics/bdbd87c31df7d304f393b8d1f3300838.png)
+
 ## Encryption & Decryption
 ### Key derivation
 
