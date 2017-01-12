@@ -18,6 +18,8 @@
 - The CEK is encrypted under the passphrase
 - The CEK is stored in the database
 
+![](https://img1.lght.pics/7b5fbd1c1a026572e38d37d8f542cfdf.png)
+
 ## Connection
 - The user types his passphrase
 - Get the CEK
