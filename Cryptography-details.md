@@ -47,6 +47,9 @@
 - Encapsulate the auth' data + salt + initialization vector + encrypted content (=chunk)
 
 ### Decryption
+
+![](https://img.lght.pics/d5cb1b18e394178e6d691ca752d5911d.png)
+
 - Do the inverse processs
 
 ## "Passphrase" change
