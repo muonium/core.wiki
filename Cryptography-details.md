@@ -48,7 +48,7 @@
 
 ### Decryption
 
-![](https://img.lght.pics/d5cb1b18e394178e6d691ca752d5911d.png)
+![](https://img1.lght.pics/fffb6f316b9d4b8fa84ab0206fa32dfd.png)
 
 - Do the inverse processs
 
