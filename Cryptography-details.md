@@ -57,6 +57,8 @@
 - Encrypt the CEK under the new re-defined typed by the user
 - Send the CEK to the servers to store it in the database
 
+![](https://img.lght.pics/0be011e8ad1bd01d912b11f4a702c13b.png)
+
 ## Reset the CEK and the passphrase
 - Delete all the files and folders of the user
 - Generate a new CEK
