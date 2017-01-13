@@ -30,6 +30,9 @@
 ![](https://img.lght.pics/bdbd87c31df7d304f393b8d1f3300838.png)
 
 ## Encryption & Decryption
+
+![](https://img.lght.pics/d5cb1b18e394178e6d691ca752d5911d.png)
+
 ### Key derivation
 
 - Check if the CEK is stored locally (if not, log out the user)
