@@ -2,7 +2,7 @@
 
 First, you need to connect to your account here :   [photon.muonium.ch](https://photon.muonium.ch/)  
 
-# Basics
+# Basis
 
 ### From the "General" tab you can upload your files and create folder to clean your space.
 
