@@ -18,7 +18,7 @@
 - The CEK is encrypted under the passphrase
 - The CEK is stored in the database
 
-![](https://img1.lght.pics/7b5fbd1c1a026572e38d37d8f542cfdf.png)
+![](https://img1.lght.pics/669fedc86128407faa4de81132ef92c0.png)
 
 ## Connection
 - The user types his passphrase
