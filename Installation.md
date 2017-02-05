@@ -14,7 +14,7 @@
 
 
 2. create a database named "cloud"
-3. create an user for the "cloud" database, give it all the privileges
+3. create an user for the "cloud" database, give it all the privileges, and exec cloud.sql in the "cloud" db.
 4. configure core/config/confDB.php like this:
 ```php
 <?php
