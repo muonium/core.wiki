@@ -6,7 +6,7 @@
 - Teachers of BTS SN IR : thanks for your time and your advices.
 - [Gwangmin Kim](http://cocomo.tistory.com/) : thanks for your database structure plans.
 - [Romain Claveau](https://github.com/Ne0Blast) : thanks for starting Muonium with us, and for your contributions. 
-- Some scientists of the [LORIA](http://www.loria.fr/en/) : thanks for letting us an access to the [Grid5000](https://www.grid5000.fr/)
+- Some scientists of the [LORIA](http://www.loria.fr/en/) : thanks for letting us an access to the [Grid5000](https://www.grid5000.fr/).
 
 ### Thanks to these persons who help us currently  :
 
