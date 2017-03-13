@@ -9,6 +9,8 @@ To wake on the right path, we wrote a text which force us to respect some rules 
 # Get involved
 You can contribute to the code, translation, the crypgraphy library (AES in JavaScript), website, and others : [here](https://github.com/muonium/core/wiki/Contribute).
 
+Also, you can make proposals [there](https://framavox.org/g/KgLMT6H2/muonium). Don't hesitate.
+
 # Why opensource ?
 
 We wrote a little text to explain why we use opensource : [here](https://github.com/quantacloud/core/wiki/Why-open-source-%3F)
