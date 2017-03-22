@@ -1,5 +1,9 @@
 **This wiki aims at helping users to become familiar with the interface.**
 
+# What is this?
+** Passphrase
+Your passphrase is the secrete password used to encrypt the key used to encrypt your files.
+
 First, you need to connect to your account here :   [photon.muonium.ch](https://photon.muonium.ch/)  
 
 # Basis
