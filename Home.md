@@ -3,9 +3,6 @@ Nowadays, private companies, secrete organizations, and governments are killing 
 
 There aren't many solutions to protect your privacy, except if you know how to use cryptography. To solve this problem we are building Muonium, to keep your datum safe through encryption.
 
-# Ethical
-To wake on the right path, we wrote a text which force us to respect some rules : [here](https://muonium.github.io).
-
 # Get involved
 You can contribute to the code, translation, the crypgraphy library (AES in JavaScript), website, and others : [here](https://github.com/muonium/core/wiki/Contribute).
 
