@@ -1,5 +1,5 @@
 # Introduction
-Nowadays, private companies, secrete organizations, and governments are killing privacy on the Internet. Muonium is fighting this phenomenon.
+Nowadays, private companies, secrete organizations, and governments are killing privacy on the Internet. Muonium is fighting them.
 
 There aren't many solutions to protect your privacy, except if you know how to use cryptography. To solve this problem we are building Muonium, to keep your datum safe through encryption.
 
