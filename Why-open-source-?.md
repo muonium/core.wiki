@@ -1,4 +1,4 @@
-We think create an open source software and an open source community is the better thing to do. Knowledge can be shared only if we write books. With the opensource community, it is the same model, we share our code. Like that, you expand your knowledge, and more like contribute or install it on your own machine.
+We think create an open source software and an open source community is the better thing to do. Thanks to open source, users will be able to trust the code behind the web application we provide.
 
 ### Without open source, you cannot progress.
 
