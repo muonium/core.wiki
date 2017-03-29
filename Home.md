@@ -8,9 +8,6 @@ You can contribute to the code, translation, the cryptography library (AES in Ja
 
 Also, you can make proposals [there](https://framavox.org/g/KgLMT6H2/muonium). Don't hesitate.
 
-# Why opensource ?
-
-We wrote a little text to explain why we use opensource : [here](https://github.com/quantacloud/core/wiki/Why-open-source-%3F)
 
 # Cryptography implementation details
 
