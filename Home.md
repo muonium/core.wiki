@@ -8,7 +8,8 @@ You can contribute to the code, translation, the cryptography library (AES in Ja
 
 Also, you can make proposals [there](https://framavox.org/g/KgLMT6H2/muonium). Don't hesitate.
 
-# # Why is Muonium opensource?
+
+# Why is Muonium opensource and libre?
 
 We think building Muonium as a free software is the better way to move forward the knowledge in cryptography implementations, and it's also the better way to build a free Internet, where everybody can contributes and believes in a project. Because Muonium is OpenSource, everybody can trust the project and confirm that we don't lie when we say that Muonium is a safe place for your personal data.
 
