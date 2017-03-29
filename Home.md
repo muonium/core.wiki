@@ -1,10 +1,10 @@
 # Introduction
-Nowadays, private companies, secrete organizations, and governments are killing privacy on Internet. Muonium is fighting this phenomenon.
+Nowadays, private companies, secrete organizations, and governments are killing privacy on the Internet. Muonium is fighting this phenomenon.
 
 There aren't many solutions to protect your privacy, except if you know how to use cryptography. To solve this problem we are building Muonium, to keep your datum safe through encryption.
 
 # Get involved
-You can contribute to the code, translation, the crypgraphy library (AES in JavaScript), website, and others : [here](https://github.com/muonium/core/wiki/Contribute).
+You can contribute to the code, translation, the cryptography library (AES in JavaScript), website, and others : [here](https://github.com/muonium/core/wiki/Contribute).
 
 Also, you can make proposals [there](https://framavox.org/g/KgLMT6H2/muonium). Don't hesitate.
 
