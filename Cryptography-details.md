@@ -42,7 +42,7 @@
 
 ### Encryption process
 
-- Generate the initialization vector on 128 bits for every chunks
+- Generate the initialization vector on 128 bits for every chunk
 - Use GCM, encrypt the chunk
 - Encapsulate the auth' data + salt + initialization vector + encrypted content (=chunk)
 
