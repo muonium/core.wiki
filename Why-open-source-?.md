@@ -10,4 +10,4 @@ With a community, we can see many possibilities. We can see bigger than if we we
 
 ## Away from greedy people
 
-A contributor will never asks you to pay him, the contributor want to contribute because he loves programming. And us, we are building Muonium because we defend privacy on the Internet and because we love programming. Only humanistic people can understand that.
+A contributor will never ask you to pay him, a contributor wants to contribute because he loves programming. And us, we are building Muonium because we defend privacy on the Internet and because we love programming. Only humanistic people can understand that.
