@@ -8,6 +8,6 @@ With opensource, you can learn how works a program, how implement cryptography i
 
 With a community, we can see many possibilities. We can see bigger than if we were alone. Because a contributor will make a small contribution, and an other contributor will make an another small contribution, and if you add 1+1+1+1+1... You can get a big number of contributors, therefore, you get a big support.
 
-## Away from greedy people
+## Away from greedy people
 
 A contributor will never asks you to pay him, the contributor want to contribute because he loves programming. And us, we are building Muonium because we defend privacy on the Internet and because we love programming. Only humanistic people can understand that.
