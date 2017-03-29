@@ -1,4 +1,4 @@
-# Cryptography keys management
+# Cryptography key management
 ## CEK - Content Encryption Key
 - Use the CEK only to proceed to a key derivation, don't use it to encrypt something
 - Must be encrypted before being stored at the server-side
