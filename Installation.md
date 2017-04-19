@@ -33,3 +33,5 @@ class confDB {
 7. go at http://[...]:[...]/core/Logout
 8. close the web browser tab, open a new one and login at http://[...]:[...]/core/
 9. Normally, all is gonna be fine! ❤️ 
+
+PS: enable mod_rewrite
