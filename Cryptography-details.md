@@ -64,3 +64,6 @@
 - Generate a new CEK
 - Encrypt the CEK under the passphrase
 - Send the CEK to the servers to store it in the database
+
+# File Sharing
+~~ coming soon ~~
