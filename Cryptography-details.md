@@ -37,7 +37,7 @@
 
 - Check if the CEK is stored locally (if not, log out the user)
 - Generate authentication data on 128 bits
-- Generate salt on 32 bits
+- Generate salt on 128 bits
 - Proceed to a key derivation under PBKDF2 with the CEK and the salt (strengthen by a factor of 7000 and 256 bits key size)
 
 ### Encryption process
