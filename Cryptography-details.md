@@ -5,6 +5,9 @@
 ## Encryption/Decryption
 - [GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) mode
 
+## Auth
+- GMAC
+
 ## Bits
 - 256 only
 
