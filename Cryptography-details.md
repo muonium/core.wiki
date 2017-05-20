@@ -2,8 +2,8 @@
 ## Key derivation
 - pbkdf2
 
-## Encryption/Decryption and authentication
-- mode GCM
+## Encryption/Decryption
+- mode [GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode)
 
 ## Bits
 - 256 only
