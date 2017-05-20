@@ -1,4 +1,8 @@
 # Crypto
+
+## Library
+- [SJCL](https://github.com/bitwiseshiftleft/sjcl)
+
 ## Key derivation
 - [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) on 256 bits
 
