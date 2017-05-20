@@ -3,7 +3,7 @@
 - pbkdf2
 
 ## Encryption/Decryption
-- mode [GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode)
+- [GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) mode
 
 ## Bits
 - 256 only
