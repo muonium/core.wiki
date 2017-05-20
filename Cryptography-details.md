@@ -1,6 +1,6 @@
 # Crypto
 ## Key derivation
-- [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2)
+- [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) on 128 bits
 
 ## Encryption/Decryption
 - [GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) mode
@@ -8,8 +8,6 @@
 ## Auth
 - GMAC
 
-## Bits
-- 256 only
 
 ## Tag length (authentication data) 
 - 128 only
