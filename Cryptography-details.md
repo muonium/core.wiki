@@ -1,6 +1,6 @@
 # Crypto
 ## Key derivation
-- pbkdf2
+- [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2)
 
 ## Encryption/Decryption
 - [GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) mode
