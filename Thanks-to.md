@@ -1,4 +1,4 @@
-- Arnaud : thanks for the design.
+- Arnaud : thanks for the initial design.
 - Quentin : thanks for your base code.
 - Olivier : thanks for your Spanish translation corrections.
 - Teachers of BTS SN IR : thanks for your time and your advices.
