@@ -36,5 +36,6 @@ class confDB {
 
 PS: enable mod_rewrite
 
+
 # Installer
 Our might want to install Muonium in an [easy way](https://github.com/muonium/install-core). Those scripts aren't tested often so maybe you'll get in trouble.
