@@ -1,8 +1,10 @@
-- Arnaud : thanks for the initial design.
-- Quentin : thanks for your base code.
-- Olivier : thanks for your Spanish translation corrections.
-- Teachers of BTS SN IR : thanks for your time and your advices.
-- [Gwangmin Kim](https://github.com/cocomo1316) : thanks for your database structure plans.
-- [Romain Claveau](https://github.com/Ne0Blast) : thanks for having started Muonium with us, and for your contributions. 
-- Some scientists of the [LORIA](http://www.loria.fr/en/) : thanks for having let us an access to the [Grid5000](https://www.grid5000.fr/).
+- Arnaud: thanks for the initial design.
+- Quentin: thanks for your base code.
+- Olivier: thanks for your Spanish translation corrections.
+- Teachers of BTS SN IR: thanks for your time and your advices.
+- [Gwangmin Kim](https://github.com/cocomo1316): thanks for your database structure plans.
+- [Romain Claveau](https://github.com/Ne0Blast): thanks for having started Muonium with us, and for your contributions.
+- [Elmer](https://github.com/eibay): Thanks for your work.
+- [Imelda](http://imeldaalonso.com/): Thanks for being a part of the team.
+- Some scientists of the [LORIA](http://www.loria.fr/en/): thanks for having let us an access to the [Grid5000](https://www.grid5000.fr/).
 - [Hoang Long Nguyen](https://github.com/LongNguyenHoang89): thanks for giving us your vision as scientist.
