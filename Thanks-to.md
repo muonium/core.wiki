@@ -2,7 +2,7 @@
 - Quentin: thanks for your base code.
 - Olivier: thanks for your Spanish translation corrections.
 - Teachers of BTS SN IR: thanks for your time and your advices.
-- [Gwangmin Kim](https://github.com/cocomo1316): thanks for your database structure plans.
+- [Gwangmin Kim](https://github.com/cocomo1316): thanks for your NoSQL database structure plans.
 - [Romain Claveau](https://github.com/Ne0Blast): thanks for having started Muonium with us, and for your contributions.
 - [Elmer](https://github.com/eibay): Thanks for your work.
 - [Imelda](http://imeldaalonso.com/): Thanks for having been a part of the team.
