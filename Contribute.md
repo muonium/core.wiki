@@ -8,4 +8,4 @@ You can help us to :
 - And other repositories if you want ! https://github.com/muonium
 - SJCL : http://bitwiseshiftleft.github.io/sjcl/
 
-Normally, each project have its own CONTRIBUTING.md file. If it doesn't, then open an issue please.
+Normally, every project has its own CONTRIBUTING.md file. If it doesn't, then open an issue please.
