@@ -5,6 +5,6 @@
 - [Gwangmin Kim](https://github.com/cocomo1316): thanks for your database structure plans.
 - [Romain Claveau](https://github.com/Ne0Blast): thanks for having started Muonium with us, and for your contributions.
 - [Elmer](https://github.com/eibay): Thanks for your work.
-- [Imelda](http://imeldaalonso.com/): Thanks for being a part of the team.
+- [Imelda](http://imeldaalonso.com/): Thanks for having been a part of the team.
 - Some scientists of the [LORIA](http://www.loria.fr/en/): thanks for having let us an access to the [Grid5000](https://www.grid5000.fr/).
 - [Hoang Long Nguyen](https://github.com/LongNguyenHoang89): thanks for giving us your vision as scientist.
