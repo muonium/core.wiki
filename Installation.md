@@ -1,7 +1,7 @@
 # Requirements
 - MySQL/MariaDB
 - HTTPD Apache, 2.4 preferred
-- PHP 5.6
+- PHP 5.6 / 7.0+
 
 # Procedure
 1. git clone https://github.com/muonium/core.git at the root of your configuration and create a folder called nova at the same level with core.git
