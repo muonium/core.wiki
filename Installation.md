@@ -21,7 +21,7 @@
 namespace config;
 class confDB {
 	const host = "a.b.c.d"; //the ip of the database server, can be localhost/127.0.0.1
-	const user = "user"; //mysql user who have the privileges on the DB "cloud"
+	const user = "user"; //mysql user who has the privileges on the DB "cloud"
 	const password = "password"; //its password
 	const db = "cloud"; //the DB
 };
